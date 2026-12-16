@@ -1,0 +1,4682 @@
+[
+ {
+  "legends": [
+   "Alt Cunningham: Soulkiller Architect",
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Jackie Welles: Pour One Out For Me"
+  ],
+  "colours": "BBG",
+  "players": 252,
+  "lists": 231,
+  "w": 883,
+  "l": 847,
+  "dr": 91,
+  "day2": 34,
+  "cut": 3,
+  "best": 1,
+  "winRate": 0.485,
+  "share": 0.1476
+ },
+ {
+  "legends": [
+   "Jackie Welles: Mama's Favorite",
+   "Padre: Man of the Cross",
+   "V: Streetkid"
+  ],
+  "colours": "GGR",
+  "players": 210,
+  "lists": 174,
+  "w": 765,
+  "l": 684,
+  "dr": 83,
+  "day2": 30,
+  "cut": 3,
+  "best": 7,
+  "winRate": 0.499,
+  "share": 0.123
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "River Ward: Detective on the Hunt",
+   "Viktor Vektor: Sit Down and Relax"
+  ],
+  "colours": "RYY",
+  "players": 208,
+  "lists": 184,
+  "w": 689,
+  "l": 645,
+  "dr": 141,
+  "day2": 27,
+  "cut": 0,
+  "best": 32,
+  "winRate": 0.467,
+  "share": 0.1219
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Muamar Reyes: El Capitán",
+   "River Ward: Detective on the Hunt"
+  ],
+  "colours": "RYY",
+  "players": 102,
+  "lists": 99,
+  "w": 301,
+  "l": 373,
+  "dr": 58,
+  "day2": 13,
+  "cut": 0,
+  "best": 69,
+  "winRate": 0.411,
+  "share": 0.0598
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Saburo Arasaka: Stubborn Patriarch",
+   "V: Streetkid"
+  ],
+  "colours": "GRR",
+  "players": 95,
+  "lists": 85,
+  "w": 328,
+  "l": 327,
+  "dr": 22,
+  "day2": 6,
+  "cut": 0,
+  "best": 33,
+  "winRate": 0.484,
+  "share": 0.0557
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Padre: Man of the Cross",
+   "V: Streetkid"
+  ],
+  "colours": "GRR",
+  "players": 63,
+  "lists": 58,
+  "w": 210,
+  "l": 206,
+  "dr": 27,
+  "day2": 7,
+  "cut": 0,
+  "best": 20,
+  "winRate": 0.474,
+  "share": 0.0369
+ },
+ {
+  "legends": [
+   "Goro Takemura: Hands Unclean",
+   "Jackie Welles: Mama's Favorite",
+   "Muamar Reyes: El Capitán"
+  ],
+  "colours": "GGY",
+  "players": 42,
+  "lists": 31,
+  "w": 225,
+  "l": 132,
+  "dr": 9,
+  "day2": 18,
+  "cut": 2,
+  "best": 4,
+  "winRate": 0.615,
+  "share": 0.0246
+ },
+ {
+  "legends": [
+   "Muamar Reyes: El Capitán",
+   "River Ward: Detective on the Hunt",
+   "V: Corporate Exile"
+  ],
+  "colours": "BYY",
+  "players": 32,
+  "lists": 31,
+  "w": 127,
+  "l": 108,
+  "dr": 19,
+  "day2": 5,
+  "cut": 3,
+  "best": 2,
+  "winRate": 0.5,
+  "share": 0.0187
+ },
+ {
+  "legends": [
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Jackie Welles: Mama's Favorite",
+   "V: Streetkid"
+  ],
+  "colours": "GGR",
+  "players": 27,
+  "lists": 27,
+  "w": 97,
+  "l": 84,
+  "dr": 19,
+  "day2": 4,
+  "cut": 0,
+  "best": 40,
+  "winRate": 0.485,
+  "share": 0.0158
+ },
+ {
+  "legends": [
+   "River Ward: Detective on the Hunt",
+   "Rogue Amendiares: Preem Solo",
+   "V: Corporate Exile"
+  ],
+  "colours": "BYY",
+  "players": 27,
+  "lists": 26,
+  "w": 103,
+  "l": 97,
+  "dr": 8,
+  "day2": 6,
+  "cut": 0,
+  "best": 53,
+  "winRate": 0.495,
+  "share": 0.0158
+ },
+ {
+  "legends": [
+   "Muamar Reyes: El Capitán",
+   "River Ward: Detective on the Hunt",
+   "Rogue Amendiares: Preem Solo"
+  ],
+  "colours": "YYY",
+  "players": 19,
+  "lists": 19,
+  "w": 46,
+  "l": 63,
+  "dr": 21,
+  "day2": 0,
+  "cut": 0,
+  "best": 500,
+  "winRate": 0.354,
+  "share": 0.0111
+ },
+ {
+  "legends": [
+   "Jackie Welles: Mama's Favorite",
+   "Panam Palmer: Nomad Cavalry",
+   "V: Streetkid"
+  ],
+  "colours": "GGR",
+  "players": 14,
+  "lists": 14,
+  "w": 44,
+  "l": 52,
+  "dr": 3,
+  "day2": 1,
+  "cut": 0,
+  "best": 165,
+  "winRate": 0.444,
+  "share": 0.0082
+ },
+ {
+  "legends": [
+   "Alt Cunningham: Soulkiller Architect",
+   "Jackie Welles: Pour One Out For Me",
+   "V: Streetkid"
+  ],
+  "colours": "BBR",
+  "players": 14,
+  "lists": 13,
+  "w": 39,
+  "l": 52,
+  "dr": 11,
+  "day2": 0,
+  "cut": 0,
+  "best": 277,
+  "winRate": 0.382,
+  "share": 0.0082
+ },
+ {
+  "legends": [
+   "Jackie Welles: Mama's Favorite",
+   "Panam Palmer: Nomad Cavalry",
+   "River Ward: Detective on the Hunt"
+  ],
+  "colours": "GGY",
+  "players": 13,
+  "lists": 13,
+  "w": 45,
+  "l": 43,
+  "dr": 6,
+  "day2": 3,
+  "cut": 1,
+  "best": 8,
+  "winRate": 0.479,
+  "share": 0.0076
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "V: Streetkid",
+   "Wakako Okada: Peace and Harmony"
+  ],
+  "colours": "BRR",
+  "players": 11,
+  "lists": 10,
+  "w": 53,
+  "l": 36,
+  "dr": 5,
+  "day2": 4,
+  "cut": 0,
+  "best": 76,
+  "winRate": 0.564,
+  "share": 0.0064
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Kerry Eurodyne: Axe, Attitude, Audience",
+   "River Ward: Detective on the Hunt"
+  ],
+  "colours": "RYY",
+  "players": 11,
+  "lists": 11,
+  "w": 45,
+  "l": 39,
+  "dr": 2,
+  "day2": 1,
+  "cut": 0,
+  "best": 183,
+  "winRate": 0.523,
+  "share": 0.0064
+ },
+ {
+  "legends": [
+   "River Ward: Detective on the Hunt",
+   "Rogue Amendiares: Preem Solo",
+   "Royce: Psycho on the Edge"
+  ],
+  "colours": "RYY",
+  "players": 11,
+  "lists": 11,
+  "w": 29,
+  "l": 40,
+  "dr": 8,
+  "day2": 0,
+  "cut": 0,
+  "best": 266,
+  "winRate": 0.377,
+  "share": 0.0064
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Judy Álvarez: Braindance Maestro",
+   "V: Streetkid"
+  ],
+  "colours": "BRR",
+  "players": 11,
+  "lists": 11,
+  "w": 22,
+  "l": 44,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 284,
+  "winRate": 0.328,
+  "share": 0.0064
+ },
+ {
+  "legends": [
+   "Muamar Reyes: El Capitán",
+   "River Ward: Detective on the Hunt",
+   "Royce: Psycho on the Edge"
+  ],
+  "colours": "RYY",
+  "players": 11,
+  "lists": 11,
+  "w": 27,
+  "l": 39,
+  "dr": 10,
+  "day2": 0,
+  "cut": 0,
+  "best": 489,
+  "winRate": 0.355,
+  "share": 0.0064
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Jackie Welles: Mama's Favorite",
+   "Padre: Man of the Cross"
+  ],
+  "colours": "GGR",
+  "players": 10,
+  "lists": 10,
+  "w": 47,
+  "l": 30,
+  "dr": 8,
+  "day2": 2,
+  "cut": 1,
+  "best": 13,
+  "winRate": 0.553,
+  "share": 0.0059
+ },
+ {
+  "legends": [
+   "Padre: Man of the Cross",
+   "Sasha Yakovleva: Won't Let You Down",
+   "V: Corporate Exile"
+  ],
+  "colours": "BBG",
+  "players": 10,
+  "lists": 10,
+  "w": 42,
+  "l": 28,
+  "dr": 6,
+  "day2": 2,
+  "cut": 0,
+  "best": 30,
+  "winRate": 0.553,
+  "share": 0.0059
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Dexter DeShawn: Off the Grid",
+   "Saburo Arasaka: Stubborn Patriarch"
+  ],
+  "colours": "GRR",
+  "players": 10,
+  "lists": 10,
+  "w": 33,
+  "l": 34,
+  "dr": 8,
+  "day2": 1,
+  "cut": 0,
+  "best": 160,
+  "winRate": 0.44,
+  "share": 0.0059
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Dum Dum: Maelstrom Triggerman",
+   "River Ward: Detective on the Hunt"
+  ],
+  "colours": "RYY",
+  "players": 10,
+  "lists": 10,
+  "w": 22,
+  "l": 37,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 388,
+  "winRate": 0.367,
+  "share": 0.0059
+ },
+ {
+  "legends": [
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Jackie Welles: Mama's Favorite",
+   "V: Corporate Exile"
+  ],
+  "colours": "BGG",
+  "players": 9,
+  "lists": 9,
+  "w": 45,
+  "l": 30,
+  "dr": 5,
+  "day2": 4,
+  "cut": 0,
+  "best": 64,
+  "winRate": 0.563,
+  "share": 0.0053
+ },
+ {
+  "legends": [
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Jackie Welles: Pour One Out For Me",
+   "Judy Álvarez: Braindance Maestro"
+  ],
+  "colours": "BBG",
+  "players": 9,
+  "lists": 9,
+  "w": 28,
+  "l": 29,
+  "dr": 6,
+  "day2": 0,
+  "cut": 0,
+  "best": 215,
+  "winRate": 0.444,
+  "share": 0.0053
+ },
+ {
+  "legends": [
+   "Alt Cunningham: Soulkiller Architect",
+   "Judy Álvarez: Braindance Maestro",
+   "V: Streetkid"
+  ],
+  "colours": "BBR",
+  "players": 9,
+  "lists": 9,
+  "w": 13,
+  "l": 32,
+  "dr": 4,
+  "day2": 0,
+  "cut": 0,
+  "best": 861,
+  "winRate": 0.265,
+  "share": 0.0053
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Dum Dum: Maelstrom Triggerman",
+   "V: Streetkid"
+  ],
+  "colours": "RRY",
+  "players": 8,
+  "lists": 8,
+  "w": 22,
+  "l": 31,
+  "dr": 0,
+  "day2": 1,
+  "cut": 0,
+  "best": 119,
+  "winRate": 0.415,
+  "share": 0.0047
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Saburo Arasaka: Stubborn Patriarch",
+   "Yorinobu Arasaka: Embracing Destruction"
+  ],
+  "colours": "GRR",
+  "players": 8,
+  "lists": 8,
+  "w": 38,
+  "l": 27,
+  "dr": 2,
+  "day2": 1,
+  "cut": 0,
+  "best": 161,
+  "winRate": 0.567,
+  "share": 0.0047
+ },
+ {
+  "legends": [
+   "Alt Cunningham: Soulkiller Architect",
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Judy Álvarez: Braindance Maestro"
+  ],
+  "colours": "BBG",
+  "players": 8,
+  "lists": 8,
+  "w": 17,
+  "l": 29,
+  "dr": 2,
+  "day2": 0,
+  "cut": 0,
+  "best": 279,
+  "winRate": 0.354,
+  "share": 0.0047
+ },
+ {
+  "legends": [
+   "River Ward: Detective on the Hunt",
+   "Royce: Psycho on the Edge",
+   "Viktor Vektor: Sit Down and Relax"
+  ],
+  "colours": "RYY",
+  "players": 8,
+  "lists": 8,
+  "w": 15,
+  "l": 27,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 322,
+  "winRate": 0.357,
+  "share": 0.0047
+ },
+ {
+  "legends": [
+   "Jackie Welles: Mama's Favorite",
+   "Johnny Silverhand: Rocking Renegade",
+   "Padre: Man of the Cross"
+  ],
+  "colours": "GGR",
+  "players": 7,
+  "lists": 7,
+  "w": 32,
+  "l": 22,
+  "dr": 1,
+  "day2": 1,
+  "cut": 0,
+  "best": 44,
+  "winRate": 0.582,
+  "share": 0.0041
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Goro Takemura: Hands Unclean",
+   "Jackie Welles: Mama's Favorite"
+  ],
+  "colours": "GGR",
+  "players": 7,
+  "lists": 7,
+  "w": 40,
+  "l": 24,
+  "dr": 1,
+  "day2": 3,
+  "cut": 0,
+  "best": 83,
+  "winRate": 0.615,
+  "share": 0.0041
+ },
+ {
+  "legends": [
+   "Dum Dum: Maelstrom Triggerman",
+   "River Ward: Detective on the Hunt",
+   "Royce: Psycho on the Edge"
+  ],
+  "colours": "RYY",
+  "players": 7,
+  "lists": 7,
+  "w": 23,
+  "l": 22,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 291,
+  "winRate": 0.511,
+  "share": 0.0041
+ },
+ {
+  "legends": [
+   "River Ward: Detective on the Hunt",
+   "Rogue Amendiares: Preem Solo",
+   "Sasha Yakovleva: Won't Let You Down"
+  ],
+  "colours": "BYY",
+  "players": 7,
+  "lists": 7,
+  "w": 20,
+  "l": 23,
+  "dr": 2,
+  "day2": 0,
+  "cut": 0,
+  "best": 373,
+  "winRate": 0.444,
+  "share": 0.0041
+ },
+ {
+  "legends": [
+   "Goro Takemura: Hands Unclean",
+   "Saburo Arasaka: Stubborn Patriarch",
+   "Yorinobu Arasaka: Embracing Destruction"
+  ],
+  "colours": "GGR",
+  "players": 7,
+  "lists": 7,
+  "w": 16,
+  "l": 27,
+  "dr": 3,
+  "day2": 0,
+  "cut": 0,
+  "best": 405,
+  "winRate": 0.348,
+  "share": 0.0041
+ },
+ {
+  "legends": [
+   "Alt Cunningham: Soulkiller Architect",
+   "V: Streetkid",
+   "Wakako Okada: Peace and Harmony"
+  ],
+  "colours": "BBR",
+  "players": 6,
+  "lists": 6,
+  "w": 27,
+  "l": 20,
+  "dr": 0,
+  "day2": 1,
+  "cut": 0,
+  "best": 73,
+  "winRate": 0.574,
+  "share": 0.0035
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "River Ward: Detective on the Hunt",
+   "Rogue Amendiares: Preem Solo"
+  ],
+  "colours": "RYY",
+  "players": 6,
+  "lists": 6,
+  "w": 24,
+  "l": 22,
+  "dr": 5,
+  "day2": 1,
+  "cut": 0,
+  "best": 199,
+  "winRate": 0.471,
+  "share": 0.0035
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Evelyn Parker: Beautiful Enigma",
+   "V: Streetkid"
+  ],
+  "colours": "BRR",
+  "players": 6,
+  "lists": 6,
+  "w": 22,
+  "l": 19,
+  "dr": 3,
+  "day2": 0,
+  "cut": 0,
+  "best": 415,
+  "winRate": 0.5,
+  "share": 0.0035
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Padre: Man of the Cross",
+   "V: Streetkid"
+  ],
+  "colours": "GRR",
+  "players": 6,
+  "lists": 6,
+  "w": 11,
+  "l": 21,
+  "dr": 4,
+  "day2": 0,
+  "cut": 0,
+  "best": 635,
+  "winRate": 0.306,
+  "share": 0.0035
+ },
+ {
+  "legends": [
+   "Jackie Welles: Pour One Out For Me",
+   "Judy Álvarez: Braindance Maestro",
+   "V: Streetkid"
+  ],
+  "colours": "BBR",
+  "players": 5,
+  "lists": 5,
+  "w": 18,
+  "l": 15,
+  "dr": 0,
+  "day2": 1,
+  "cut": 0,
+  "best": 105,
+  "winRate": 0.545,
+  "share": 0.0029
+ },
+ {
+  "legends": [
+   "Muamar Reyes: El Capitán",
+   "River Ward: Detective on the Hunt",
+   "Sasha Yakovleva: Won't Let You Down"
+  ],
+  "colours": "BYY",
+  "players": 5,
+  "lists": 5,
+  "w": 17,
+  "l": 14,
+  "dr": 3,
+  "day2": 1,
+  "cut": 0,
+  "best": 113,
+  "winRate": 0.5,
+  "share": 0.0029
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Jackie Welles: Mama's Favorite",
+   "V: Streetkid"
+  ],
+  "colours": "GRR",
+  "players": 5,
+  "lists": 5,
+  "w": 21,
+  "l": 21,
+  "dr": 0,
+  "day2": 2,
+  "cut": 0,
+  "best": 194,
+  "winRate": 0.5,
+  "share": 0.0029
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Johnny Silverhand: Rocking Renegade"
+  ],
+  "colours": "GRR",
+  "players": 5,
+  "lists": 5,
+  "w": 19,
+  "l": 18,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 303,
+  "winRate": 0.5,
+  "share": 0.0029
+ },
+ {
+  "legends": [
+   "Jackie Welles: Mama's Favorite",
+   "Muamar Reyes: El Capitán",
+   "Viktor Vektor: Sit Down and Relax"
+  ],
+  "colours": "GYY",
+  "players": 5,
+  "lists": 3,
+  "w": 17,
+  "l": 19,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 365,
+  "winRate": 0.459,
+  "share": 0.0029
+ },
+ {
+  "legends": [
+   "Jackie Welles: Mama's Favorite",
+   "Padre: Man of the Cross",
+   "Sasha Yakovleva: Won't Let You Down"
+  ],
+  "colours": "BGG",
+  "players": 5,
+  "lists": 5,
+  "w": 18,
+  "l": 19,
+  "dr": 3,
+  "day2": 0,
+  "cut": 0,
+  "best": 416,
+  "winRate": 0.45,
+  "share": 0.0029
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Panam Palmer: Nomad Cavalry",
+   "River Ward: Detective on the Hunt"
+  ],
+  "colours": "GRY",
+  "players": 5,
+  "lists": 5,
+  "w": 13,
+  "l": 17,
+  "dr": 3,
+  "day2": 0,
+  "cut": 0,
+  "best": 419,
+  "winRate": 0.394,
+  "share": 0.0029
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Saburo Arasaka: Stubborn Patriarch"
+  ],
+  "colours": "GGR",
+  "players": 5,
+  "lists": 5,
+  "w": 9,
+  "l": 25,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 481,
+  "winRate": 0.265,
+  "share": 0.0029
+ },
+ {
+  "legends": [
+   "Jackie Welles: Pour One Out For Me",
+   "Judy Álvarez: Braindance Maestro",
+   "V: Corporate Exile"
+  ],
+  "colours": "BBB",
+  "players": 5,
+  "lists": 3,
+  "w": 17,
+  "l": 18,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 526,
+  "winRate": 0.472,
+  "share": 0.0029
+ },
+ {
+  "legends": [
+   "Johnny Silverhand: Rocking Renegade",
+   "Kerry Eurodyne: Axe, Attitude, Audience",
+   "River Ward: Detective on the Hunt"
+  ],
+  "colours": "RYY",
+  "players": 5,
+  "lists": 5,
+  "w": 11,
+  "l": 12,
+  "dr": 4,
+  "day2": 0,
+  "cut": 0,
+  "best": 577,
+  "winRate": 0.407,
+  "share": 0.0029
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Jackie Welles: Mama's Favorite",
+   "Panam Palmer: Nomad Cavalry"
+  ],
+  "colours": "GGR",
+  "players": 5,
+  "lists": 5,
+  "w": 10,
+  "l": 19,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 726,
+  "winRate": 0.333,
+  "share": 0.0029
+ },
+ {
+  "legends": [
+   "Jackie Welles: Mama's Favorite",
+   "Padre: Man of the Cross",
+   "V: Corporate Exile"
+  ],
+  "colours": "BGG",
+  "players": 4,
+  "lists": 4,
+  "w": 21,
+  "l": 12,
+  "dr": 0,
+  "day2": 1,
+  "cut": 0,
+  "best": 17,
+  "winRate": 0.636,
+  "share": 0.0023
+ },
+ {
+  "legends": [
+   "Kerry Eurodyne: Axe, Attitude, Audience",
+   "River Ward: Detective on the Hunt",
+   "V: Corporate Exile"
+  ],
+  "colours": "BYY",
+  "players": 4,
+  "lists": 4,
+  "w": 17,
+  "l": 10,
+  "dr": 2,
+  "day2": 1,
+  "cut": 0,
+  "best": 122,
+  "winRate": 0.586,
+  "share": 0.0023
+ },
+ {
+  "legends": [
+   "Jackie Welles: Mama's Favorite",
+   "Johnny Silverhand: Rocking Renegade",
+   "Panam Palmer: Nomad Cavalry"
+  ],
+  "colours": "GGR",
+  "players": 4,
+  "lists": 4,
+  "w": 16,
+  "l": 17,
+  "dr": 2,
+  "day2": 1,
+  "cut": 0,
+  "best": 140,
+  "winRate": 0.457,
+  "share": 0.0023
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Johnny Silverhand: Rocking Renegade",
+   "Kerry Eurodyne: Axe, Attitude, Audience"
+  ],
+  "colours": "RRY",
+  "players": 4,
+  "lists": 4,
+  "w": 11,
+  "l": 17,
+  "dr": 3,
+  "day2": 1,
+  "cut": 0,
+  "best": 141,
+  "winRate": 0.355,
+  "share": 0.0023
+ },
+ {
+  "legends": [
+   "Johnny Silverhand: Rocking Renegade",
+   "River Ward: Detective on the Hunt",
+   "Viktor Vektor: Sit Down and Relax"
+  ],
+  "colours": "RYY",
+  "players": 4,
+  "lists": 4,
+  "w": 10,
+  "l": 11,
+  "dr": 5,
+  "day2": 0,
+  "cut": 0,
+  "best": 245,
+  "winRate": 0.385,
+  "share": 0.0023
+ },
+ {
+  "legends": [
+   "Johnny Silverhand: Rocking Renegade",
+   "River Ward: Detective on the Hunt",
+   "V: Streetkid"
+  ],
+  "colours": "RRY",
+  "players": 4,
+  "lists": 4,
+  "w": 15,
+  "l": 14,
+  "dr": 2,
+  "day2": 0,
+  "cut": 0,
+  "best": 259,
+  "winRate": 0.484,
+  "share": 0.0023
+ },
+ {
+  "legends": [
+   "Jackie Welles: Mama's Favorite",
+   "Panam Palmer: Nomad Cavalry",
+   "Sasha Yakovleva: Won't Let You Down"
+  ],
+  "colours": "BGG",
+  "players": 4,
+  "lists": 4,
+  "w": 14,
+  "l": 16,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 423,
+  "winRate": 0.467,
+  "share": 0.0023
+ },
+ {
+  "legends": [
+   "Alt Cunningham: Soulkiller Architect",
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Wakako Okada: Peace and Harmony"
+  ],
+  "colours": "BBG",
+  "players": 4,
+  "lists": 4,
+  "w": 8,
+  "l": 13,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 637,
+  "winRate": 0.364,
+  "share": 0.0023
+ },
+ {
+  "legends": [
+   "Alt Cunningham: Soulkiller Architect",
+   "Hanako Arasaka: Daughter of the Emperor",
+   "V: Corporate Exile"
+  ],
+  "colours": "BBG",
+  "players": 4,
+  "lists": 4,
+  "w": 9,
+  "l": 18,
+  "dr": 3,
+  "day2": 0,
+  "cut": 0,
+  "best": 776,
+  "winRate": 0.3,
+  "share": 0.0023
+ },
+ {
+  "legends": [
+   "Goro Takemura: Hands Unclean",
+   "Jackie Welles: Mama's Favorite",
+   "Rogue Amendiares: Preem Solo"
+  ],
+  "colours": "GGY",
+  "players": 3,
+  "lists": 3,
+  "w": 15,
+  "l": 10,
+  "dr": 0,
+  "day2": 1,
+  "cut": 0,
+  "best": 36,
+  "winRate": 0.6,
+  "share": 0.0018
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Muamar Reyes: El Capitán",
+   "V: Streetkid"
+  ],
+  "colours": "RRY",
+  "players": 3,
+  "lists": 3,
+  "w": 13,
+  "l": 13,
+  "dr": 0,
+  "day2": 1,
+  "cut": 0,
+  "best": 74,
+  "winRate": 0.5,
+  "share": 0.0018
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Muamar Reyes: El Capitán",
+   "V: Streetkid"
+  ],
+  "colours": "RRY",
+  "players": 3,
+  "lists": 3,
+  "w": 14,
+  "l": 11,
+  "dr": 0,
+  "day2": 1,
+  "cut": 0,
+  "best": 95,
+  "winRate": 0.56,
+  "share": 0.0018
+ },
+ {
+  "legends": [
+   "Jackie Welles: Mama's Favorite",
+   "River Ward: Detective on the Hunt",
+   "Rogue Amendiares: Preem Solo"
+  ],
+  "colours": "GYY",
+  "players": 3,
+  "lists": 3,
+  "w": 18,
+  "l": 9,
+  "dr": 3,
+  "day2": 2,
+  "cut": 0,
+  "best": 110,
+  "winRate": 0.6,
+  "share": 0.0018
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Judy Álvarez: Braindance Maestro",
+   "Wakako Okada: Peace and Harmony"
+  ],
+  "colours": "BBR",
+  "players": 3,
+  "lists": 2,
+  "w": 17,
+  "l": 10,
+  "dr": 0,
+  "day2": 1,
+  "cut": 0,
+  "best": 164,
+  "winRate": 0.63,
+  "share": 0.0018
+ },
+ {
+  "legends": [
+   "Jackie Welles: Mama's Favorite",
+   "River Ward: Detective on the Hunt",
+   "V: Corporate Exile"
+  ],
+  "colours": "BGY",
+  "players": 3,
+  "lists": 2,
+  "w": 16,
+  "l": 11,
+  "dr": 0,
+  "day2": 1,
+  "cut": 0,
+  "best": 167,
+  "winRate": 0.593,
+  "share": 0.0018
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Dexter DeShawn: Off the Grid",
+   "Jackie Welles: Mama's Favorite"
+  ],
+  "colours": "GRR",
+  "players": 3,
+  "lists": 2,
+  "w": 12,
+  "l": 11,
+  "dr": 1,
+  "day2": 1,
+  "cut": 0,
+  "best": 198,
+  "winRate": 0.5,
+  "share": 0.0018
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Padre: Man of the Cross"
+  ],
+  "colours": "GGR",
+  "players": 3,
+  "lists": 3,
+  "w": 10,
+  "l": 12,
+  "dr": 1,
+  "day2": 1,
+  "cut": 0,
+  "best": 208,
+  "winRate": 0.435,
+  "share": 0.0018
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Evelyn Parker: Beautiful Enigma",
+   "Royce: Psycho on the Edge"
+  ],
+  "colours": "BRR",
+  "players": 3,
+  "lists": 3,
+  "w": 13,
+  "l": 11,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 242,
+  "winRate": 0.542,
+  "share": 0.0018
+ },
+ {
+  "legends": [
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Jackie Welles: Pour One Out For Me",
+   "V: Corporate Exile"
+  ],
+  "colours": "BBG",
+  "players": 3,
+  "lists": 3,
+  "w": 13,
+  "l": 9,
+  "dr": 2,
+  "day2": 0,
+  "cut": 0,
+  "best": 247,
+  "winRate": 0.542,
+  "share": 0.0018
+ },
+ {
+  "legends": [
+   "Jackie Welles: Mama's Favorite",
+   "Johnny Silverhand: Rocking Renegade",
+   "Muamar Reyes: El Capitán"
+  ],
+  "colours": "GRY",
+  "players": 3,
+  "lists": 3,
+  "w": 14,
+  "l": 9,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 315,
+  "winRate": 0.609,
+  "share": 0.0018
+ },
+ {
+  "legends": [
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Jackie Welles: Mama's Favorite",
+   "Johnny Silverhand: Rocking Renegade"
+  ],
+  "colours": "GGR",
+  "players": 3,
+  "lists": 3,
+  "w": 8,
+  "l": 11,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 349,
+  "winRate": 0.4,
+  "share": 0.0018
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Goro Takemura: Vengeful Bodyguard",
+   "Hanako Arasaka: Daughter of the Emperor"
+  ],
+  "colours": "GGR",
+  "players": 3,
+  "lists": 3,
+  "w": 9,
+  "l": 11,
+  "dr": 2,
+  "day2": 0,
+  "cut": 0,
+  "best": 402,
+  "winRate": 0.409,
+  "share": 0.0018
+ },
+ {
+  "legends": [
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Panam Palmer: Nomad Cavalry",
+   "Sasha Yakovleva: Won't Let You Down"
+  ],
+  "colours": "BGG",
+  "players": 3,
+  "lists": 3,
+  "w": 9,
+  "l": 9,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 478,
+  "winRate": 0.5,
+  "share": 0.0018
+ },
+ {
+  "legends": [
+   "Jackie Welles: Mama's Favorite",
+   "Panam Palmer: Nomad Cavalry",
+   "V: Corporate Exile"
+  ],
+  "colours": "BGG",
+  "players": 3,
+  "lists": 3,
+  "w": 8,
+  "l": 10,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 530,
+  "winRate": 0.421,
+  "share": 0.0018
+ },
+ {
+  "legends": [
+   "Dum Dum: Maelstrom Triggerman",
+   "River Ward: Detective on the Hunt",
+   "Viktor Vektor: Sit Down and Relax"
+  ],
+  "colours": "YYY",
+  "players": 3,
+  "lists": 3,
+  "w": 4,
+  "l": 10,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 554,
+  "winRate": 0.267,
+  "share": 0.0018
+ },
+ {
+  "legends": [
+   "Panam Palmer: Nomad Cavalry",
+   "River Ward: Detective on the Hunt",
+   "Rogue Amendiares: Preem Solo"
+  ],
+  "colours": "GYY",
+  "players": 3,
+  "lists": 3,
+  "w": 7,
+  "l": 10,
+  "dr": 4,
+  "day2": 0,
+  "cut": 0,
+  "best": 615,
+  "winRate": 0.333,
+  "share": 0.0018
+ },
+ {
+  "legends": [
+   "Alt Cunningham: Soulkiller Architect",
+   "Jackie Welles: Pour One Out For Me",
+   "V: Corporate Exile"
+  ],
+  "colours": "BBB",
+  "players": 3,
+  "lists": 3,
+  "w": 11,
+  "l": 13,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 734,
+  "winRate": 0.458,
+  "share": 0.0018
+ },
+ {
+  "legends": [
+   "Kerry Eurodyne: Axe, Attitude, Audience",
+   "River Ward: Detective on the Hunt",
+   "Rogue Amendiares: Preem Solo"
+  ],
+  "colours": "YYY",
+  "players": 3,
+  "lists": 3,
+  "w": 7,
+  "l": 11,
+  "dr": 3,
+  "day2": 0,
+  "cut": 0,
+  "best": 781,
+  "winRate": 0.333,
+  "share": 0.0018
+ },
+ {
+  "legends": [
+   "River Ward: Detective on the Hunt",
+   "Rogue Amendiares: Preem Solo",
+   "Viktor Vektor: Sit Down and Relax"
+  ],
+  "colours": "YYY",
+  "players": 3,
+  "lists": 3,
+  "w": 1,
+  "l": 10,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1480,
+  "winRate": 0.091,
+  "share": 0.0018
+ },
+ {
+  "legends": [
+   "Jackie Welles: Mama's Favorite",
+   "River Ward: Detective on the Hunt",
+   "V: Streetkid"
+  ],
+  "colours": "GRY",
+  "players": 2,
+  "lists": 2,
+  "w": 12,
+  "l": 7,
+  "dr": 1,
+  "day2": 1,
+  "cut": 1,
+  "best": 15,
+  "winRate": 0.6,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Goro Takemura: Vengeful Bodyguard",
+   "V: Streetkid"
+  ],
+  "colours": "GRR",
+  "players": 2,
+  "lists": 2,
+  "w": 9,
+  "l": 8,
+  "dr": 0,
+  "day2": 1,
+  "cut": 0,
+  "best": 75,
+  "winRate": 0.529,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Goro Takemura: Vengeful Bodyguard",
+   "Jackie Welles: Mama's Favorite",
+   "V: Streetkid"
+  ],
+  "colours": "GGR",
+  "players": 2,
+  "lists": 2,
+  "w": 10,
+  "l": 7,
+  "dr": 0,
+  "day2": 1,
+  "cut": 0,
+  "best": 106,
+  "winRate": 0.588,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Jackie Welles: Pour One Out For Me",
+   "Padre: Man of the Cross",
+   "Sasha Yakovleva: Won't Let You Down"
+  ],
+  "colours": "BBG",
+  "players": 2,
+  "lists": 2,
+  "w": 10,
+  "l": 6,
+  "dr": 0,
+  "day2": 1,
+  "cut": 0,
+  "best": 112,
+  "winRate": 0.625,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Jackie Welles: Mama's Favorite",
+   "Muamar Reyes: El Capitán",
+   "Padre: Man of the Cross"
+  ],
+  "colours": "GGY",
+  "players": 2,
+  "lists": 2,
+  "w": 12,
+  "l": 7,
+  "dr": 0,
+  "day2": 1,
+  "cut": 0,
+  "best": 133,
+  "winRate": 0.632,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Muamar Reyes: El Capitán",
+   "Viktor Vektor: Sit Down and Relax"
+  ],
+  "colours": "RYY",
+  "players": 2,
+  "lists": 2,
+  "w": 10,
+  "l": 9,
+  "dr": 0,
+  "day2": 1,
+  "cut": 0,
+  "best": 146,
+  "winRate": 0.526,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "River Ward: Detective on the Hunt",
+   "V: Streetkid"
+  ],
+  "colours": "RRY",
+  "players": 2,
+  "lists": 2,
+  "w": 9,
+  "l": 10,
+  "dr": 0,
+  "day2": 1,
+  "cut": 0,
+  "best": 201,
+  "winRate": 0.474,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "River Ward: Detective on the Hunt",
+   "Rogue Amendiares: Preem Solo",
+   "V: Streetkid"
+  ],
+  "colours": "RYY",
+  "players": 2,
+  "lists": 2,
+  "w": 8,
+  "l": 8,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 243,
+  "winRate": 0.5,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Dum Dum: Maelstrom Triggerman",
+   "River Ward: Detective on the Hunt",
+   "V: Corporate Exile"
+  ],
+  "colours": "BYY",
+  "players": 2,
+  "lists": 2,
+  "w": 8,
+  "l": 7,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 260,
+  "winRate": 0.533,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Goro Takemura: Hands Unclean",
+   "Jackie Welles: Mama's Favorite",
+   "Johnny Silverhand: Rocking Renegade"
+  ],
+  "colours": "GGR",
+  "players": 2,
+  "lists": 2,
+  "w": 8,
+  "l": 7,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 307,
+  "winRate": 0.533,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Saburo Arasaka: Stubborn Patriarch",
+   "V: Streetkid"
+  ],
+  "colours": "GRR",
+  "players": 2,
+  "lists": 1,
+  "w": 9,
+  "l": 7,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 318,
+  "winRate": 0.563,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Judy Álvarez: Braindance Maestro",
+   "V: Streetkid"
+  ],
+  "colours": "BRR",
+  "players": 2,
+  "lists": 2,
+  "w": 9,
+  "l": 7,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 338,
+  "winRate": 0.563,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Johnny Silverhand: Rocking Renegade",
+   "River Ward: Detective on the Hunt",
+   "Royce: Psycho on the Edge"
+  ],
+  "colours": "RRY",
+  "players": 2,
+  "lists": 2,
+  "w": 6,
+  "l": 7,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 351,
+  "winRate": 0.462,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Alt Cunningham: Soulkiller Architect",
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Sasha Yakovleva: Won't Let You Down"
+  ],
+  "colours": "BBG",
+  "players": 2,
+  "lists": 2,
+  "w": 7,
+  "l": 9,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 363,
+  "winRate": 0.438,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Goro Takemura: Vengeful Bodyguard",
+   "Jackie Welles: Mama's Favorite",
+   "Johnny Silverhand: Rocking Renegade"
+  ],
+  "colours": "GGR",
+  "players": 2,
+  "lists": 2,
+  "w": 9,
+  "l": 6,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 406,
+  "winRate": 0.563,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Johnny Silverhand: Rocking Renegade",
+   "Kerry Eurodyne: Axe, Attitude, Audience",
+   "Rogue Amendiares: Preem Solo"
+  ],
+  "colours": "RYY",
+  "players": 2,
+  "lists": 2,
+  "w": 7,
+  "l": 8,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 527,
+  "winRate": 0.438,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Panam Palmer: Nomad Cavalry",
+   "V: Streetkid"
+  ],
+  "colours": "GRR",
+  "players": 2,
+  "lists": 2,
+  "w": 7,
+  "l": 9,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 552,
+  "winRate": 0.438,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Jackie Welles: Mama's Favorite",
+   "Johnny Silverhand: Rocking Renegade",
+   "River Ward: Detective on the Hunt"
+  ],
+  "colours": "GRY",
+  "players": 2,
+  "lists": 2,
+  "w": 7,
+  "l": 8,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 576,
+  "winRate": 0.438,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "River Ward: Detective on the Hunt",
+   "V: Streetkid"
+  ],
+  "colours": "RRY",
+  "players": 2,
+  "lists": 2,
+  "w": 4,
+  "l": 7,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 589,
+  "winRate": 0.364,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Panam Palmer: Nomad Cavalry",
+   "V: Streetkid"
+  ],
+  "colours": "GGR",
+  "players": 2,
+  "lists": 2,
+  "w": 5,
+  "l": 7,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 644,
+  "winRate": 0.417,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Evelyn Parker: Beautiful Enigma",
+   "Hanako Arasaka: Daughter of the Emperor",
+   "V: Corporate Exile"
+  ],
+  "colours": "BBG",
+  "players": 2,
+  "lists": 2,
+  "w": 8,
+  "l": 8,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 668,
+  "winRate": 0.5,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Jackie Welles: Mama's Favorite",
+   "Padre: Man of the Cross",
+   "Royce: Psycho on the Edge"
+  ],
+  "colours": "GGR",
+  "players": 2,
+  "lists": 2,
+  "w": 3,
+  "l": 4,
+  "dr": 3,
+  "day2": 0,
+  "cut": 0,
+  "best": 720,
+  "winRate": 0.3,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Evelyn Parker: Beautiful Enigma",
+   "Goro Takemura: Hands Unclean",
+   "Royce: Psycho on the Edge"
+  ],
+  "colours": "BGR",
+  "players": 2,
+  "lists": 2,
+  "w": 7,
+  "l": 8,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 746,
+  "winRate": 0.438,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Johnny Silverhand: Rocking Renegade",
+   "Muamar Reyes: El Capitán",
+   "River Ward: Detective on the Hunt"
+  ],
+  "colours": "RYY",
+  "players": 2,
+  "lists": 2,
+  "w": 5,
+  "l": 6,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 749,
+  "winRate": 0.417,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Johnny Silverhand: Rocking Renegade",
+   "V: Streetkid"
+  ],
+  "colours": "GRR",
+  "players": 2,
+  "lists": 2,
+  "w": 6,
+  "l": 7,
+  "dr": 3,
+  "day2": 0,
+  "cut": 0,
+  "best": 761,
+  "winRate": 0.375,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Dum Dum: Maelstrom Triggerman",
+   "River Ward: Detective on the Hunt",
+   "Rogue Amendiares: Preem Solo"
+  ],
+  "colours": "YYY",
+  "players": 2,
+  "lists": 2,
+  "w": 5,
+  "l": 7,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 767,
+  "winRate": 0.417,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Evelyn Parker: Beautiful Enigma",
+   "Judy Álvarez: Braindance Maestro",
+   "V: Streetkid"
+  ],
+  "colours": "BBR",
+  "players": 2,
+  "lists": 2,
+  "w": 5,
+  "l": 7,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 771,
+  "winRate": 0.385,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "River Ward: Detective on the Hunt",
+   "Royce: Psycho on the Edge"
+  ],
+  "colours": "RRY",
+  "players": 2,
+  "lists": 2,
+  "w": 4,
+  "l": 7,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 858,
+  "winRate": 0.333,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Goro Takemura: Vengeful Bodyguard",
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Royce: Psycho on the Edge"
+  ],
+  "colours": "GGR",
+  "players": 2,
+  "lists": 2,
+  "w": 5,
+  "l": 10,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 862,
+  "winRate": 0.313,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Goro Takemura: Hands Unclean",
+   "Jackie Welles: Mama's Favorite",
+   "River Ward: Detective on the Hunt"
+  ],
+  "colours": "GGY",
+  "players": 2,
+  "lists": 2,
+  "w": 5,
+  "l": 5,
+  "dr": 4,
+  "day2": 0,
+  "cut": 0,
+  "best": 869,
+  "winRate": 0.357,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Jackie Welles: Pour One Out For Me",
+   "Judy Álvarez: Braindance Maestro"
+  ],
+  "colours": "BBR",
+  "players": 2,
+  "lists": 2,
+  "w": 3,
+  "l": 9,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 941,
+  "winRate": 0.25,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Padre: Man of the Cross",
+   "Royce: Psycho on the Edge",
+   "V: Streetkid"
+  ],
+  "colours": "GRR",
+  "players": 2,
+  "lists": 2,
+  "w": 5,
+  "l": 10,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 948,
+  "winRate": 0.313,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Goro Takemura: Hands Unclean",
+   "Johnny Silverhand: Rocking Renegade",
+   "Panam Palmer: Nomad Cavalry"
+  ],
+  "colours": "GGR",
+  "players": 2,
+  "lists": 2,
+  "w": 4,
+  "l": 7,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 999,
+  "winRate": 0.364,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Johnny Silverhand: Rocking Renegade",
+   "River Ward: Detective on the Hunt",
+   "Rogue Amendiares: Preem Solo"
+  ],
+  "colours": "RYY",
+  "players": 2,
+  "lists": 2,
+  "w": 6,
+  "l": 9,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1005,
+  "winRate": 0.4,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Kerry Eurodyne: Axe, Attitude, Audience",
+   "Muamar Reyes: El Capitán",
+   "River Ward: Detective on the Hunt"
+  ],
+  "colours": "YYY",
+  "players": 2,
+  "lists": 2,
+  "w": 5,
+  "l": 10,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1028,
+  "winRate": 0.333,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Kerry Eurodyne: Axe, Attitude, Audience",
+   "Rogue Amendiares: Preem Solo",
+   "Royce: Psycho on the Edge"
+  ],
+  "colours": "RYY",
+  "players": 2,
+  "lists": 2,
+  "w": 3,
+  "l": 7,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 1190,
+  "winRate": 0.273,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Alt Cunningham: Soulkiller Architect",
+   "Muamar Reyes: El Capitán",
+   "River Ward: Detective on the Hunt"
+  ],
+  "colours": "BYY",
+  "players": 2,
+  "lists": 2,
+  "w": 4,
+  "l": 7,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1200,
+  "winRate": 0.364,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Jackie Welles: Mama's Favorite",
+   "Sasha Yakovleva: Won't Let You Down"
+  ],
+  "colours": "BGG",
+  "players": 2,
+  "lists": 2,
+  "w": 3,
+  "l": 7,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1213,
+  "winRate": 0.3,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Jackie Welles: Mama's Favorite",
+   "Muamar Reyes: El Capitán",
+   "River Ward: Detective on the Hunt"
+  ],
+  "colours": "GYY",
+  "players": 2,
+  "lists": 2,
+  "w": 4,
+  "l": 8,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1229,
+  "winRate": 0.333,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Johnny Silverhand: Rocking Renegade",
+   "Muamar Reyes: El Capitán"
+  ],
+  "colours": "RRY",
+  "players": 2,
+  "lists": 2,
+  "w": 3,
+  "l": 8,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1276,
+  "winRate": 0.273,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Muamar Reyes: El Capitán",
+   "Rogue Amendiares: Preem Solo"
+  ],
+  "colours": "GYY",
+  "players": 2,
+  "lists": 2,
+  "w": 1,
+  "l": 7,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 1404,
+  "winRate": 0.111,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Dum Dum: Maelstrom Triggerman",
+   "Panam Palmer: Nomad Cavalry",
+   "River Ward: Detective on the Hunt"
+  ],
+  "colours": "GYY",
+  "players": 2,
+  "lists": 2,
+  "w": 1,
+  "l": 8,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1457,
+  "winRate": 0.111,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Johnny Silverhand: Rocking Renegade",
+   "Muamar Reyes: El Capitán",
+   "Royce: Psycho on the Edge"
+  ],
+  "colours": "RRY",
+  "players": 2,
+  "lists": 2,
+  "w": 1,
+  "l": 7,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1503,
+  "winRate": 0.125,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Dum Dum: Maelstrom Triggerman",
+   "Muamar Reyes: El Capitán",
+   "River Ward: Detective on the Hunt"
+  ],
+  "colours": "YYY",
+  "players": 2,
+  "lists": 2,
+  "w": 1,
+  "l": 11,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1522,
+  "winRate": 0.083,
+  "share": 0.0012
+ },
+ {
+  "legends": [
+   "Alt Cunningham: Soulkiller Architect",
+   "Dexter DeShawn: Off the Grid",
+   "Wakako Okada: Peace and Harmony"
+  ],
+  "colours": "BBR",
+  "players": 1,
+  "lists": 1,
+  "w": 10,
+  "l": 1,
+  "dr": 2,
+  "day2": 1,
+  "cut": 1,
+  "best": 5,
+  "winRate": 0.769,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Jackie Welles: Mama's Favorite",
+   "Muamar Reyes: El Capitán"
+  ],
+  "colours": "GRY",
+  "players": 1,
+  "lists": 1,
+  "w": 9,
+  "l": 2,
+  "dr": 1,
+  "day2": 1,
+  "cut": 1,
+  "best": 11,
+  "winRate": 0.75,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Jackie Welles: Mama's Favorite",
+   "River Ward: Detective on the Hunt",
+   "Viktor Vektor: Sit Down and Relax"
+  ],
+  "colours": "GYY",
+  "players": 1,
+  "lists": 1,
+  "w": 9,
+  "l": 2,
+  "dr": 0,
+  "day2": 1,
+  "cut": 0,
+  "best": 28,
+  "winRate": 0.818,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Muamar Reyes: El Capitán",
+   "Panam Palmer: Nomad Cavalry",
+   "River Ward: Detective on the Hunt"
+  ],
+  "colours": "GYY",
+  "players": 1,
+  "lists": 1,
+  "w": 9,
+  "l": 2,
+  "dr": 0,
+  "day2": 1,
+  "cut": 0,
+  "best": 29,
+  "winRate": 0.818,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Muamar Reyes: El Capitán",
+   "V: Corporate Exile"
+  ],
+  "colours": "BRY",
+  "players": 1,
+  "lists": 1,
+  "w": 8,
+  "l": 3,
+  "dr": 0,
+  "day2": 1,
+  "cut": 0,
+  "best": 86,
+  "winRate": 0.727,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Padre: Man of the Cross",
+   "Yorinobu Arasaka: Embracing Destruction"
+  ],
+  "colours": "GRR",
+  "players": 1,
+  "lists": 1,
+  "w": 7,
+  "l": 4,
+  "dr": 0,
+  "day2": 1,
+  "cut": 0,
+  "best": 132,
+  "winRate": 0.636,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Dexter DeShawn: Off the Grid",
+   "Evelyn Parker: Beautiful Enigma"
+  ],
+  "colours": "BRR",
+  "players": 1,
+  "lists": 1,
+  "w": 7,
+  "l": 4,
+  "dr": 0,
+  "day2": 1,
+  "cut": 0,
+  "best": 143,
+  "winRate": 0.636,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "River Ward: Detective on the Hunt",
+   "Royce: Psycho on the Edge",
+   "V: Corporate Exile"
+  ],
+  "colours": "BRY",
+  "players": 1,
+  "lists": 1,
+  "w": 7,
+  "l": 4,
+  "dr": 0,
+  "day2": 1,
+  "cut": 0,
+  "best": 152,
+  "winRate": 0.636,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Goro Takemura: Hands Unclean",
+   "Jackie Welles: Mama's Favorite",
+   "Yorinobu Arasaka: Embracing Destruction"
+  ],
+  "colours": "GGR",
+  "players": 1,
+  "lists": 1,
+  "w": 7,
+  "l": 4,
+  "dr": 0,
+  "day2": 1,
+  "cut": 0,
+  "best": 162,
+  "winRate": 0.636,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Jackie Welles: Mama's Favorite",
+   "River Ward: Detective on the Hunt"
+  ],
+  "colours": "GGY",
+  "players": 1,
+  "lists": 1,
+  "w": 6,
+  "l": 3,
+  "dr": 2,
+  "day2": 1,
+  "cut": 0,
+  "best": 185,
+  "winRate": 0.545,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "River Ward: Detective on the Hunt",
+   "Rogue Amendiares: Preem Solo"
+  ],
+  "colours": "RYY",
+  "players": 1,
+  "lists": 1,
+  "w": 6,
+  "l": 5,
+  "dr": 0,
+  "day2": 1,
+  "cut": 0,
+  "best": 197,
+  "winRate": 0.545,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Dexter DeShawn: Off the Grid",
+   "Muamar Reyes: El Capitán"
+  ],
+  "colours": "RRY",
+  "players": 1,
+  "lists": 1,
+  "w": 5,
+  "l": 2,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 228,
+  "winRate": 0.625,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Hanako Arasaka: Daughter of the Emperor",
+   "V: Streetkid"
+  ],
+  "colours": "GRR",
+  "players": 1,
+  "lists": 1,
+  "w": 5,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 244,
+  "winRate": 0.625,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Goro Takemura: Hands Unclean",
+   "River Ward: Detective on the Hunt",
+   "Viktor Vektor: Sit Down and Relax"
+  ],
+  "colours": "GYY",
+  "players": 1,
+  "lists": 1,
+  "w": 5,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 248,
+  "winRate": 0.625,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Jackie Welles: Mama's Favorite",
+   "Johnny Silverhand: Rocking Renegade",
+   "V: Streetkid"
+  ],
+  "colours": "GRR",
+  "players": 1,
+  "lists": 1,
+  "w": 5,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 262,
+  "winRate": 0.625,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Kerry Eurodyne: Axe, Attitude, Audience",
+   "V: Streetkid"
+  ],
+  "colours": "RRY",
+  "players": 1,
+  "lists": 1,
+  "w": 5,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 325,
+  "winRate": 0.625,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Padre: Man of the Cross",
+   "Yorinobu Arasaka: Embracing Destruction"
+  ],
+  "colours": "GRR",
+  "players": 1,
+  "lists": 1,
+  "w": 5,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 353,
+  "winRate": 0.625,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Goro Takemura: Hands Unclean",
+   "Jackie Welles: Mama's Favorite",
+   "V: Streetkid"
+  ],
+  "colours": "GGR",
+  "players": 1,
+  "lists": 1,
+  "w": 5,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 367,
+  "winRate": 0.625,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Hanako Arasaka: Daughter of the Emperor",
+   "River Ward: Detective on the Hunt"
+  ],
+  "colours": "GRY",
+  "players": 1,
+  "lists": 1,
+  "w": 5,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 377,
+  "winRate": 0.625,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Muamar Reyes: El Capitán",
+   "Royce: Psycho on the Edge"
+  ],
+  "colours": "RRY",
+  "players": 1,
+  "lists": 1,
+  "w": 4,
+  "l": 1,
+  "dr": 3,
+  "day2": 0,
+  "cut": 0,
+  "best": 404,
+  "winRate": 0.5,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Panam Palmer: Nomad Cavalry",
+   "River Ward: Detective on the Hunt",
+   "V: Streetkid"
+  ],
+  "colours": "GRY",
+  "players": 1,
+  "lists": 1,
+  "w": 5,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 437,
+  "winRate": 0.625,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Goro Takemura: Hands Unclean",
+   "Kerry Eurodyne: Axe, Attitude, Audience",
+   "Rogue Amendiares: Preem Solo"
+  ],
+  "colours": "GYY",
+  "players": 1,
+  "lists": 1,
+  "w": 5,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 467,
+  "winRate": 0.625,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Dexter DeShawn: Off the Grid",
+   "Kerry Eurodyne: Axe, Attitude, Audience"
+  ],
+  "colours": "RRY",
+  "players": 1,
+  "lists": 1,
+  "w": 5,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 468,
+  "winRate": 0.625,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Panam Palmer: Nomad Cavalry",
+   "V: Corporate Exile"
+  ],
+  "colours": "BGG",
+  "players": 1,
+  "lists": 1,
+  "w": 5,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 475,
+  "winRate": 0.625,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Evelyn Parker: Beautiful Enigma",
+   "Judy Álvarez: Braindance Maestro",
+   "Royce: Psycho on the Edge"
+  ],
+  "colours": "BBR",
+  "players": 1,
+  "lists": 1,
+  "w": 5,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 479,
+  "winRate": 0.625,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Evelyn Parker: Beautiful Enigma",
+   "V: Streetkid"
+  ],
+  "colours": "BRR",
+  "players": 1,
+  "lists": 1,
+  "w": 5,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 482,
+  "winRate": 0.625,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Muamar Reyes: El Capitán",
+   "River Ward: Detective on the Hunt",
+   "V: Streetkid"
+  ],
+  "colours": "RYY",
+  "players": 1,
+  "lists": 1,
+  "w": 4,
+  "l": 3,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 496,
+  "winRate": 0.5,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Dum Dum: Maelstrom Triggerman",
+   "Padre: Man of the Cross",
+   "River Ward: Detective on the Hunt"
+  ],
+  "colours": "GYY",
+  "players": 1,
+  "lists": 1,
+  "w": 4,
+  "l": 3,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 510,
+  "winRate": 0.5,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Goro Takemura: Vengeful Bodyguard",
+   "Jackie Welles: Mama's Favorite",
+   "V: Corporate Exile"
+  ],
+  "colours": "BGG",
+  "players": 1,
+  "lists": 1,
+  "w": 4,
+  "l": 3,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 529,
+  "winRate": 0.5,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Dum Dum: Maelstrom Triggerman",
+   "Goro Takemura: Hands Unclean",
+   "Panam Palmer: Nomad Cavalry"
+  ],
+  "colours": "GGY",
+  "players": 1,
+  "lists": 1,
+  "w": 4,
+  "l": 3,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 539,
+  "winRate": 0.5,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Goro Takemura: Vengeful Bodyguard",
+   "Royce: Psycho on the Edge"
+  ],
+  "colours": "GRR",
+  "players": 1,
+  "lists": 1,
+  "w": 4,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 559,
+  "winRate": 0.5,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Dum Dum: Maelstrom Triggerman",
+   "Royce: Psycho on the Edge"
+  ],
+  "colours": "RRY",
+  "players": 1,
+  "lists": 1,
+  "w": 4,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 569,
+  "winRate": 0.5,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Jackie Welles: Mama's Favorite"
+  ],
+  "colours": "GGR",
+  "players": 1,
+  "lists": 1,
+  "w": 4,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 573,
+  "winRate": 0.5,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Jackie Welles: Mama's Favorite",
+   "Panam Palmer: Nomad Cavalry",
+   "Rogue Amendiares: Preem Solo"
+  ],
+  "colours": "GGY",
+  "players": 1,
+  "lists": 1,
+  "w": 4,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 581,
+  "winRate": 0.5,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Judy Álvarez: Braindance Maestro",
+   "Kerry Eurodyne: Axe, Attitude, Audience",
+   "Muamar Reyes: El Capitán"
+  ],
+  "colours": "BYY",
+  "players": 1,
+  "lists": 1,
+  "w": 4,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 590,
+  "winRate": 0.5,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Dum Dum: Maelstrom Triggerman",
+   "Jackie Welles: Mama's Favorite",
+   "Viktor Vektor: Sit Down and Relax"
+  ],
+  "colours": "GYY",
+  "players": 1,
+  "lists": 1,
+  "w": 4,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 610,
+  "winRate": 0.5,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Goro Takemura: Vengeful Bodyguard",
+   "Jackie Welles: Mama's Favorite",
+   "Judy Álvarez: Braindance Maestro"
+  ],
+  "colours": "BGG",
+  "players": 1,
+  "lists": 1,
+  "w": 4,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 626,
+  "winRate": 0.5,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Jackie Welles: Mama's Favorite",
+   "River Ward: Detective on the Hunt",
+   "Royce: Psycho on the Edge"
+  ],
+  "colours": "GRY",
+  "players": 1,
+  "lists": 1,
+  "w": 4,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 628,
+  "winRate": 0.5,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Rogue Amendiares: Preem Solo",
+   "V: Corporate Exile",
+   "Wakako Okada: Peace and Harmony"
+  ],
+  "colours": "BBY",
+  "players": 1,
+  "lists": 1,
+  "w": 4,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 662,
+  "winRate": 0.5,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Jackie Welles: Pour One Out For Me",
+   "Sasha Yakovleva: Won't Let You Down"
+  ],
+  "colours": "BBG",
+  "players": 1,
+  "lists": 1,
+  "w": 4,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 685,
+  "winRate": 0.5,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Goro Takemura: Hands Unclean",
+   "Muamar Reyes: El Capitán",
+   "Rogue Amendiares: Preem Solo"
+  ],
+  "colours": "GYY",
+  "players": 1,
+  "lists": 1,
+  "w": 4,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 715,
+  "winRate": 0.5,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Padre: Man of the Cross",
+   "Sasha Yakovleva: Won't Let You Down"
+  ],
+  "colours": "BGG",
+  "players": 1,
+  "lists": 1,
+  "w": 4,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 731,
+  "winRate": 0.5,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Evelyn Parker: Beautiful Enigma",
+   "Johnny Silverhand: Rocking Renegade",
+   "Royce: Psycho on the Edge"
+  ],
+  "colours": "BRR",
+  "players": 1,
+  "lists": 1,
+  "w": 4,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 740,
+  "winRate": 0.5,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Muamar Reyes: El Capitán",
+   "Rogue Amendiares: Preem Solo"
+  ],
+  "colours": "RYY",
+  "players": 1,
+  "lists": 1,
+  "w": 4,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 757,
+  "winRate": 0.5,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Goro Takemura: Vengeful Bodyguard",
+   "Panam Palmer: Nomad Cavalry"
+  ],
+  "colours": "GGR",
+  "players": 1,
+  "lists": 1,
+  "w": 4,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 759,
+  "winRate": 0.5,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Johnny Silverhand: Rocking Renegade",
+   "Kerry Eurodyne: Axe, Attitude, Audience",
+   "Panam Palmer: Nomad Cavalry"
+  ],
+  "colours": "GRY",
+  "players": 1,
+  "lists": 1,
+  "w": 3,
+  "l": 2,
+  "dr": 3,
+  "day2": 0,
+  "cut": 0,
+  "best": 763,
+  "winRate": 0.375,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Goro Takemura: Vengeful Bodyguard",
+   "Johnny Silverhand: Rocking Renegade",
+   "Panam Palmer: Nomad Cavalry"
+  ],
+  "colours": "GGR",
+  "players": 1,
+  "lists": 1,
+  "w": 4,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 769,
+  "winRate": 0.5,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Panam Palmer: Nomad Cavalry"
+  ],
+  "colours": "GGR",
+  "players": 1,
+  "lists": 1,
+  "w": 3,
+  "l": 2,
+  "dr": 3,
+  "day2": 0,
+  "cut": 0,
+  "best": 780,
+  "winRate": 0.375,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Jackie Welles: Mama's Favorite",
+   "Muamar Reyes: El Capitán",
+   "Rogue Amendiares: Preem Solo"
+  ],
+  "colours": "GYY",
+  "players": 1,
+  "lists": 1,
+  "w": 3,
+  "l": 3,
+  "dr": 2,
+  "day2": 0,
+  "cut": 0,
+  "best": 799,
+  "winRate": 0.375,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Dexter DeShawn: Off the Grid",
+   "V: Corporate Exile"
+  ],
+  "colours": "BRR",
+  "players": 1,
+  "lists": 1,
+  "w": 3,
+  "l": 4,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 809,
+  "winRate": 0.375,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Goro Takemura: Vengeful Bodyguard",
+   "V: Corporate Exile",
+   "Wakako Okada: Peace and Harmony"
+  ],
+  "colours": "BBG",
+  "players": 1,
+  "lists": 1,
+  "w": 3,
+  "l": 4,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 828,
+  "winRate": 0.375,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Padre: Man of the Cross"
+  ],
+  "colours": "GGR",
+  "players": 1,
+  "lists": 1,
+  "w": 3,
+  "l": 3,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 833,
+  "winRate": 0.429,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Jackie Welles: Mama's Favorite",
+   "V: Streetkid"
+  ],
+  "colours": "GRR",
+  "players": 1,
+  "lists": 1,
+  "w": 3,
+  "l": 4,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 834,
+  "winRate": 0.375,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Rogue Amendiares: Preem Solo",
+   "Viktor Vektor: Sit Down and Relax"
+  ],
+  "colours": "RYY",
+  "players": 1,
+  "lists": 1,
+  "w": 3,
+  "l": 4,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 852,
+  "winRate": 0.375,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Sasha Yakovleva: Won't Let You Down",
+   "V: Corporate Exile"
+  ],
+  "colours": "BBG",
+  "players": 1,
+  "lists": 1,
+  "w": 3,
+  "l": 5,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 907,
+  "winRate": 0.375,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Rogue Amendiares: Preem Solo",
+   "Royce: Psycho on the Edge",
+   "V: Streetkid"
+  ],
+  "colours": "RRY",
+  "players": 1,
+  "lists": 1,
+  "w": 3,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 934,
+  "winRate": 0.5,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Padre: Man of the Cross",
+   "Saburo Arasaka: Stubborn Patriarch"
+  ],
+  "colours": "GGR",
+  "players": 1,
+  "lists": 1,
+  "w": 3,
+  "l": 5,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 935,
+  "winRate": 0.375,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Goro Takemura: Hands Unclean",
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Rogue Amendiares: Preem Solo"
+  ],
+  "colours": "GGY",
+  "players": 1,
+  "lists": 1,
+  "w": 3,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 979,
+  "winRate": 0.5,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Muamar Reyes: El Capitán",
+   "River Ward: Detective on the Hunt"
+  ],
+  "colours": "GYY",
+  "players": 1,
+  "lists": 1,
+  "w": 3,
+  "l": 5,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 988,
+  "winRate": 0.375,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Evelyn Parker: Beautiful Enigma",
+   "River Ward: Detective on the Hunt",
+   "Rogue Amendiares: Preem Solo"
+  ],
+  "colours": "BYY",
+  "players": 1,
+  "lists": 1,
+  "w": 3,
+  "l": 5,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 993,
+  "winRate": 0.375,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Johnny Silverhand: Rocking Renegade",
+   "Padre: Man of the Cross",
+   "V: Streetkid"
+  ],
+  "colours": "GRR",
+  "players": 1,
+  "lists": 1,
+  "w": 3,
+  "l": 5,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1016,
+  "winRate": 0.375,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Sasha Yakovleva: Won't Let You Down",
+   "V: Streetkid"
+  ],
+  "colours": "BRR",
+  "players": 1,
+  "lists": 1,
+  "w": 3,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1026,
+  "winRate": 0.5,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Muamar Reyes: El Capitán",
+   "Rogue Amendiares: Preem Solo",
+   "Royce: Psycho on the Edge"
+  ],
+  "colours": "RYY",
+  "players": 1,
+  "lists": 1,
+  "w": 3,
+  "l": 5,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1053,
+  "winRate": 0.375,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Jackie Welles: Pour One Out For Me",
+   "Wakako Okada: Peace and Harmony"
+  ],
+  "colours": "BBG",
+  "players": 1,
+  "lists": 1,
+  "w": 3,
+  "l": 5,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1063,
+  "winRate": 0.375,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Jackie Welles: Mama's Favorite",
+   "Padre: Man of the Cross"
+  ],
+  "colours": "GGR",
+  "players": 1,
+  "lists": 1,
+  "w": 3,
+  "l": 5,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1065,
+  "winRate": 0.375,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Goro Takemura: Hands Unclean",
+   "V: Streetkid"
+  ],
+  "colours": "GRR",
+  "players": 1,
+  "lists": 1,
+  "w": 3,
+  "l": 5,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1069,
+  "winRate": 0.375,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Alt Cunningham: Soulkiller Architect",
+   "Judy Álvarez: Braindance Maestro"
+  ],
+  "colours": "BBR",
+  "players": 1,
+  "lists": 1,
+  "w": 3,
+  "l": 5,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1073,
+  "winRate": 0.375,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Dum Dum: Maelstrom Triggerman",
+   "River Ward: Detective on the Hunt",
+   "V: Streetkid"
+  ],
+  "colours": "RYY",
+  "players": 1,
+  "lists": 1,
+  "w": 2,
+  "l": 3,
+  "dr": 3,
+  "day2": 0,
+  "cut": 0,
+  "best": 1079,
+  "winRate": 0.25,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Goro Takemura: Hands Unclean",
+   "Saburo Arasaka: Stubborn Patriarch"
+  ],
+  "colours": "GGR",
+  "players": 1,
+  "lists": 1,
+  "w": 3,
+  "l": 5,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1095,
+  "winRate": 0.375,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Johnny Silverhand: Rocking Renegade",
+   "Kerry Eurodyne: Axe, Attitude, Audience"
+  ],
+  "colours": "RRY",
+  "players": 1,
+  "lists": 1,
+  "w": 2,
+  "l": 3,
+  "dr": 3,
+  "day2": 0,
+  "cut": 0,
+  "best": 1096,
+  "winRate": 0.25,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Kerry Eurodyne: Axe, Attitude, Audience",
+   "Muamar Reyes: El Capitán",
+   "V: Streetkid"
+  ],
+  "colours": "RYY",
+  "players": 1,
+  "lists": 1,
+  "w": 3,
+  "l": 5,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1118,
+  "winRate": 0.375,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Goro Takemura: Hands Unclean",
+   "Royce: Psycho on the Edge",
+   "Saburo Arasaka: Stubborn Patriarch"
+  ],
+  "colours": "GGR",
+  "players": 1,
+  "lists": 1,
+  "w": 3,
+  "l": 5,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1124,
+  "winRate": 0.375,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Dum Dum: Maelstrom Triggerman",
+   "Johnny Silverhand: Rocking Renegade",
+   "River Ward: Detective on the Hunt"
+  ],
+  "colours": "RYY",
+  "players": 1,
+  "lists": 1,
+  "w": 2,
+  "l": 4,
+  "dr": 2,
+  "day2": 0,
+  "cut": 0,
+  "best": 1138,
+  "winRate": 0.25,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Johnny Silverhand: Rocking Renegade",
+   "Panam Palmer: Nomad Cavalry",
+   "V: Streetkid"
+  ],
+  "colours": "GRR",
+  "players": 1,
+  "lists": 1,
+  "w": 2,
+  "l": 4,
+  "dr": 2,
+  "day2": 0,
+  "cut": 0,
+  "best": 1139,
+  "winRate": 0.25,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Padre: Man of the Cross",
+   "Panam Palmer: Nomad Cavalry",
+   "Sasha Yakovleva: Won't Let You Down"
+  ],
+  "colours": "BGG",
+  "players": 1,
+  "lists": 1,
+  "w": 2,
+  "l": 3,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 1144,
+  "winRate": 0.333,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Evelyn Parker: Beautiful Enigma",
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Jackie Welles: Mama's Favorite"
+  ],
+  "colours": "BGG",
+  "players": 1,
+  "lists": 1,
+  "w": 2,
+  "l": 5,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 1150,
+  "winRate": 0.25,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Muamar Reyes: El Capitán",
+   "Rogue Amendiares: Preem Solo",
+   "V: Corporate Exile"
+  ],
+  "colours": "BYY",
+  "players": 1,
+  "lists": 1,
+  "w": 2,
+  "l": 4,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 1154,
+  "winRate": 0.286,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Judy Álvarez: Braindance Maestro",
+   "Rogue Amendiares: Preem Solo",
+   "Sasha Yakovleva: Won't Let You Down"
+  ],
+  "colours": "BBY",
+  "players": 1,
+  "lists": 1,
+  "w": 2,
+  "l": 5,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 1178,
+  "winRate": 0.25,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Goro Takemura: Vengeful Bodyguard",
+   "V: Streetkid"
+  ],
+  "colours": "GRR",
+  "players": 1,
+  "lists": 1,
+  "w": 2,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1195,
+  "winRate": 0.4,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Alt Cunningham: Soulkiller Architect",
+   "Rogue Amendiares: Preem Solo",
+   "V: Corporate Exile"
+  ],
+  "colours": "BBY",
+  "players": 1,
+  "lists": 1,
+  "w": 2,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1209,
+  "winRate": 0.333,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Muamar Reyes: El Capitán",
+   "River Ward: Detective on the Hunt",
+   "Wakako Okada: Peace and Harmony"
+  ],
+  "colours": "BYY",
+  "players": 1,
+  "lists": 1,
+  "w": 2,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1210,
+  "winRate": 0.4,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Jackie Welles: Mama's Favorite",
+   "Panam Palmer: Nomad Cavalry",
+   "Royce: Psycho on the Edge"
+  ],
+  "colours": "GGR",
+  "players": 1,
+  "lists": 1,
+  "w": 2,
+  "l": 5,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1223,
+  "winRate": 0.286,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Panam Palmer: Nomad Cavalry",
+   "Rogue Amendiares: Preem Solo",
+   "V: Corporate Exile"
+  ],
+  "colours": "BGY",
+  "players": 1,
+  "lists": 1,
+  "w": 2,
+  "l": 5,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1227,
+  "winRate": 0.286,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Dum Dum: Maelstrom Triggerman",
+   "V: Streetkid"
+  ],
+  "colours": "RRY",
+  "players": 1,
+  "lists": 1,
+  "w": 2,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1286,
+  "winRate": 0.4,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Goro Takemura: Vengeful Bodyguard",
+   "Hanako Arasaka: Daughter of the Emperor",
+   "V: Streetkid"
+  ],
+  "colours": "GGR",
+  "players": 1,
+  "lists": 1,
+  "w": 2,
+  "l": 6,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1291,
+  "winRate": 0.25,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Jackie Welles: Mama's Favorite",
+   "Padre: Man of the Cross",
+   "River Ward: Detective on the Hunt"
+  ],
+  "colours": "GGY",
+  "players": 1,
+  "lists": 1,
+  "w": 2,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1293,
+  "winRate": 0.333,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Alt Cunningham: Soulkiller Architect",
+   "Judy Álvarez: Braindance Maestro",
+   "Muamar Reyes: El Capitán"
+  ],
+  "colours": "BBY",
+  "players": 1,
+  "lists": 1,
+  "w": 2,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1316,
+  "winRate": 0.333,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Panam Palmer: Nomad Cavalry",
+   "River Ward: Detective on the Hunt",
+   "Viktor Vektor: Sit Down and Relax"
+  ],
+  "colours": "GYY",
+  "players": 1,
+  "lists": 1,
+  "w": 2,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1325,
+  "winRate": 0.333,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Johnny Silverhand: Rocking Renegade",
+   "River Ward: Detective on the Hunt"
+  ],
+  "colours": "RRY",
+  "players": 1,
+  "lists": 1,
+  "w": 2,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1330,
+  "winRate": 0.4,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Goro Takemura: Vengeful Bodyguard",
+   "Hanako Arasaka: Daughter of the Emperor"
+  ],
+  "colours": "GGR",
+  "players": 1,
+  "lists": 1,
+  "w": 1,
+  "l": 4,
+  "dr": 3,
+  "day2": 0,
+  "cut": 0,
+  "best": 1345,
+  "winRate": 0.125,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Yorinobu Arasaka: Embracing Destruction"
+  ],
+  "colours": "GRR",
+  "players": 1,
+  "lists": 1,
+  "w": 1,
+  "l": 3,
+  "dr": 2,
+  "day2": 0,
+  "cut": 0,
+  "best": 1351,
+  "winRate": 0.167,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Evelyn Parker: Beautiful Enigma",
+   "Jackie Welles: Pour One Out For Me",
+   "V: Corporate Exile"
+  ],
+  "colours": "BBB",
+  "players": 1,
+  "lists": 1,
+  "w": 1,
+  "l": 3,
+  "dr": 2,
+  "day2": 0,
+  "cut": 0,
+  "best": 1357,
+  "winRate": 0.167,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "River Ward: Detective on the Hunt",
+   "Sasha Yakovleva: Won't Let You Down",
+   "Viktor Vektor: Sit Down and Relax"
+  ],
+  "colours": "BYY",
+  "players": 1,
+  "lists": 1,
+  "w": 1,
+  "l": 5,
+  "dr": 2,
+  "day2": 0,
+  "cut": 0,
+  "best": 1361,
+  "winRate": 0.125,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Padre: Man of the Cross",
+   "Panam Palmer: Nomad Cavalry",
+   "Royce: Psycho on the Edge"
+  ],
+  "colours": "GGR",
+  "players": 1,
+  "lists": 1,
+  "w": 1,
+  "l": 5,
+  "dr": 2,
+  "day2": 0,
+  "cut": 0,
+  "best": 1362,
+  "winRate": 0.125,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Dexter DeShawn: Off the Grid",
+   "Judy Álvarez: Braindance Maestro"
+  ],
+  "colours": "BRR",
+  "players": 1,
+  "lists": 1,
+  "w": 1,
+  "l": 3,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 1382,
+  "winRate": 0.2,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Goro Takemura: Vengeful Bodyguard",
+   "River Ward: Detective on the Hunt",
+   "V: Corporate Exile"
+  ],
+  "colours": "BGY",
+  "players": 1,
+  "lists": 1,
+  "w": 1,
+  "l": 1,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1418,
+  "winRate": 0.5,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Dum Dum: Maelstrom Triggerman",
+   "Goro Takemura: Vengeful Bodyguard",
+   "Royce: Psycho on the Edge"
+  ],
+  "colours": "GRY",
+  "players": 1,
+  "lists": 1,
+  "w": 1,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1425,
+  "winRate": 0.25,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Muamar Reyes: El Capitán",
+   "Padre: Man of the Cross"
+  ],
+  "colours": "GRY",
+  "players": 1,
+  "lists": 1,
+  "w": 1,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1434,
+  "winRate": 0.25,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Goro Takemura: Vengeful Bodyguard",
+   "Jackie Welles: Pour One Out For Me",
+   "V: Corporate Exile"
+  ],
+  "colours": "BBG",
+  "players": 1,
+  "lists": 1,
+  "w": 1,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1439,
+  "winRate": 0.25,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Padre: Man of the Cross",
+   "Panam Palmer: Nomad Cavalry"
+  ],
+  "colours": "GGR",
+  "players": 1,
+  "lists": 1,
+  "w": 1,
+  "l": 5,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1444,
+  "winRate": 0.167,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Jackie Welles: Mama's Favorite",
+   "Panam Palmer: Nomad Cavalry"
+  ],
+  "colours": "GGR",
+  "players": 1,
+  "lists": 1,
+  "w": 1,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1470,
+  "winRate": 0.25,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Jackie Welles: Pour One Out For Me",
+   "Muamar Reyes: El Capitán",
+   "Sasha Yakovleva: Won't Let You Down"
+  ],
+  "colours": "BBY",
+  "players": 1,
+  "lists": 1,
+  "w": 1,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1475,
+  "winRate": 0.2,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Goro Takemura: Hands Unclean",
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Muamar Reyes: El Capitán"
+  ],
+  "colours": "GGY",
+  "players": 1,
+  "lists": 1,
+  "w": 1,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1482,
+  "winRate": 0.2,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Johnny Silverhand: Rocking Renegade",
+   "Kerry Eurodyne: Axe, Attitude, Audience",
+   "Royce: Psycho on the Edge"
+  ],
+  "colours": "RRY",
+  "players": 1,
+  "lists": 1,
+  "w": 1,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1488,
+  "winRate": 0.2,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Jackie Welles: Pour One Out For Me",
+   "Rogue Amendiares: Preem Solo",
+   "V: Corporate Exile"
+  ],
+  "colours": "BBY",
+  "players": 1,
+  "lists": 1,
+  "w": 1,
+  "l": 7,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1496,
+  "winRate": 0.125,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Alt Cunningham: Soulkiller Architect",
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Panam Palmer: Nomad Cavalry"
+  ],
+  "colours": "BGG",
+  "players": 1,
+  "lists": 1,
+  "w": 1,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1499,
+  "winRate": 0.25,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Dum Dum: Maelstrom Triggerman",
+   "Rogue Amendiares: Preem Solo",
+   "V: Corporate Exile"
+  ],
+  "colours": "BYY",
+  "players": 1,
+  "lists": 1,
+  "w": 1,
+  "l": 5,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1505,
+  "winRate": 0.167,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Evelyn Parker: Beautiful Enigma",
+   "Goro Takemura: Vengeful Bodyguard",
+   "River Ward: Detective on the Hunt"
+  ],
+  "colours": "BGY",
+  "players": 1,
+  "lists": 1,
+  "w": 1,
+  "l": 2,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1506,
+  "winRate": 0.333,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Goro Takemura: Vengeful Bodyguard",
+   "Panam Palmer: Nomad Cavalry",
+   "Viktor Vektor: Sit Down and Relax"
+  ],
+  "colours": "GGY",
+  "players": 1,
+  "lists": 1,
+  "w": 1,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1507,
+  "winRate": 0.2,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Muamar Reyes: El Capitán",
+   "Padre: Man of the Cross"
+  ],
+  "colours": "GGY",
+  "players": 1,
+  "lists": 1,
+  "w": 1,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1512,
+  "winRate": 0.25,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Alt Cunningham: Soulkiller Architect",
+   "Johnny Silverhand: Rocking Renegade",
+   "V: Streetkid"
+  ],
+  "colours": "BRR",
+  "players": 1,
+  "lists": 1,
+  "w": 1,
+  "l": 6,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1517,
+  "winRate": 0.143,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Goro Takemura: Hands Unclean",
+   "River Ward: Detective on the Hunt",
+   "Saburo Arasaka: Stubborn Patriarch"
+  ],
+  "colours": "GGY",
+  "players": 1,
+  "lists": 1,
+  "w": 1,
+  "l": 7,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1541,
+  "winRate": 0.125,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Jackie Welles: Pour One Out For Me",
+   "Johnny Silverhand: Rocking Renegade",
+   "Sasha Yakovleva: Won't Let You Down"
+  ],
+  "colours": "BBR",
+  "players": 1,
+  "lists": 1,
+  "w": 1,
+  "l": 6,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1549,
+  "winRate": 0.143,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Goro Takemura: Hands Unclean",
+   "Panam Palmer: Nomad Cavalry",
+   "River Ward: Detective on the Hunt"
+  ],
+  "colours": "GGY",
+  "players": 1,
+  "lists": 1,
+  "w": 0,
+  "l": 4,
+  "dr": 2,
+  "day2": 0,
+  "cut": 0,
+  "best": 1559,
+  "winRate": 0,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Goro Takemura: Vengeful Bodyguard",
+   "Panam Palmer: Nomad Cavalry",
+   "River Ward: Detective on the Hunt"
+  ],
+  "colours": "GGY",
+  "players": 1,
+  "lists": 1,
+  "w": 0,
+  "l": 2,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 1563,
+  "winRate": 0,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Evelyn Parker: Beautiful Enigma",
+   "Goro Takemura: Hands Unclean",
+   "Panam Palmer: Nomad Cavalry"
+  ],
+  "colours": "BGG",
+  "players": 1,
+  "lists": 1,
+  "w": 0,
+  "l": 3,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 1574,
+  "winRate": 0,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Alt Cunningham: Soulkiller Architect",
+   "Padre: Man of the Cross",
+   "V: Corporate Exile"
+  ],
+  "colours": "BBG",
+  "players": 1,
+  "lists": 1,
+  "w": 0,
+  "l": 4,
+  "dr": 1,
+  "day2": 0,
+  "cut": 0,
+  "best": 1578,
+  "winRate": 0,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Panam Palmer: Nomad Cavalry",
+   "River Ward: Detective on the Hunt",
+   "Royce: Psycho on the Edge"
+  ],
+  "colours": "GRY",
+  "players": 1,
+  "lists": 1,
+  "w": 0,
+  "l": 1,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1579,
+  "winRate": 0,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Jackie Welles: Pour One Out For Me",
+   "V: Streetkid"
+  ],
+  "colours": "BRR",
+  "players": 1,
+  "lists": 1,
+  "w": 0,
+  "l": 1,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1582,
+  "winRate": 0,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Padre: Man of the Cross",
+   "Saburo Arasaka: Stubborn Patriarch",
+   "V: Streetkid"
+  ],
+  "colours": "GGR",
+  "players": 1,
+  "lists": 1,
+  "w": 0,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1585,
+  "winRate": 0,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Dum Dum: Maelstrom Triggerman",
+   "Muamar Reyes: El Capitán"
+  ],
+  "colours": "RYY",
+  "players": 1,
+  "lists": 1,
+  "w": 0,
+  "l": 1,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1589,
+  "winRate": 0,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Alt Cunningham: Soulkiller Architect",
+   "Judy Álvarez: Braindance Maestro",
+   "V: Corporate Exile"
+  ],
+  "colours": "BBB",
+  "players": 1,
+  "lists": 1,
+  "w": 0,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1610,
+  "winRate": 0,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Jackie Welles: Pour One Out For Me",
+   "V: Corporate Exile",
+   "Viktor Vektor: Sit Down and Relax"
+  ],
+  "colours": "BBY",
+  "players": 1,
+  "lists": 1,
+  "w": 0,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1621,
+  "winRate": 0,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Kerry Eurodyne: Axe, Attitude, Audience",
+   "River Ward: Detective on the Hunt",
+   "Royce: Psycho on the Edge"
+  ],
+  "colours": "RYY",
+  "players": 1,
+  "lists": 1,
+  "w": 0,
+  "l": 1,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1625,
+  "winRate": 0,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Alt Cunningham: Soulkiller Architect",
+   "Jackie Welles: Pour One Out For Me",
+   "Padre: Man of the Cross"
+  ],
+  "colours": "BBG",
+  "players": 1,
+  "lists": 1,
+  "w": 0,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1626,
+  "winRate": 0,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Judy Álvarez: Braindance Maestro",
+   "V: Streetkid",
+   "Wakako Okada: Peace and Harmony"
+  ],
+  "colours": "BBR",
+  "players": 1,
+  "lists": 1,
+  "w": 0,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1642,
+  "winRate": 0,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Kerry Eurodyne: Axe, Attitude, Audience",
+   "Royce: Psycho on the Edge",
+   "V: Streetkid"
+  ],
+  "colours": "RRY",
+  "players": 1,
+  "lists": 1,
+  "w": 0,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1643,
+  "winRate": 0,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Johnny Silverhand: Rocking Renegade",
+   "River Ward: Detective on the Hunt"
+  ],
+  "colours": "RRY",
+  "players": 1,
+  "lists": 1,
+  "w": 0,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1650,
+  "winRate": 0,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Alt Cunningham: Soulkiller Architect",
+   "Hanako Arasaka: Daughter of the Emperor",
+   "Jackie Welles: Mama's Favorite"
+  ],
+  "colours": "BGG",
+  "players": 1,
+  "lists": 1,
+  "w": 0,
+  "l": 5,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1663,
+  "winRate": 0,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Alt Cunningham: Soulkiller Architect",
+   "Panam Palmer: Nomad Cavalry",
+   "V: Corporate Exile"
+  ],
+  "colours": "BBG",
+  "players": 1,
+  "lists": 1,
+  "w": 0,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1668,
+  "winRate": 0,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Rogue Amendiares: Preem Solo",
+   "Royce: Psycho on the Edge",
+   "Viktor Vektor: Sit Down and Relax"
+  ],
+  "colours": "RYY",
+  "players": 1,
+  "lists": 1,
+  "w": 0,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1671,
+  "winRate": 0,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Judy Álvarez: Braindance Maestro",
+   "Muamar Reyes: El Capitán",
+   "Rogue Amendiares: Preem Solo"
+  ],
+  "colours": "BYY",
+  "players": 1,
+  "lists": 1,
+  "w": 0,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1680,
+  "winRate": 0,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Goro Takemura: Hands Unclean",
+   "Jackie Welles: Mama's Favorite",
+   "Sasha Yakovleva: Won't Let You Down"
+  ],
+  "colours": "BGG",
+  "players": 1,
+  "lists": 1,
+  "w": 0,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1683,
+  "winRate": 0,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Adam Smasher: Ender of Legends",
+   "Goro Takemura: Vengeful Bodyguard",
+   "Saburo Arasaka: Stubborn Patriarch"
+  ],
+  "colours": "GGR",
+  "players": 1,
+  "lists": 1,
+  "w": 0,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1697,
+  "winRate": 0,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Alt Cunningham: Soulkiller Architect",
+   "River Ward: Detective on the Hunt",
+   "Rogue Amendiares: Preem Solo"
+  ],
+  "colours": "BYY",
+  "players": 1,
+  "lists": 1,
+  "w": 0,
+  "l": 2,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1705,
+  "winRate": 0,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Goro Takemura: Hands Unclean",
+   "Jackie Welles: Pour One Out For Me",
+   "V: Corporate Exile"
+  ],
+  "colours": "BBG",
+  "players": 1,
+  "lists": 1,
+  "w": 0,
+  "l": 4,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1709,
+  "winRate": 0,
+  "share": 0.0006
+ },
+ {
+  "legends": [
+   "Dexter DeShawn: Off the Grid",
+   "Padre: Man of the Cross",
+   "Wakako Okada: Peace and Harmony"
+  ],
+  "colours": "BGR",
+  "players": 1,
+  "lists": 1,
+  "w": 0,
+  "l": 3,
+  "dr": 0,
+  "day2": 0,
+  "cut": 0,
+  "best": 1713,
+  "winRate": 0,
+  "share": 0.0006
+ }
+]
